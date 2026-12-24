@@ -1,5 +1,7 @@
 # Solana 1H Bar Paper — Volatility-Adjusted Momentum B
 
+Deterministic paper trading on hourly bars; no real funds.
+
 [![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 [![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/ssjeje998-afk/sol-1h-bar-paper-dec24b/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 [![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/ssjeje998-afk/sol-1h-bar-paper-dec24b/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
